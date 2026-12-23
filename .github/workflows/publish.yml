@@ -1,0 +1,19 @@
+name: Publish installer
+on:
+  push:
+    paths:
+      - 'ScreenshotViewer-Setup-3.exe'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish pre-QR release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v3.0.2-pre-qr ScreenshotViewer-Setup-3.exe --title "Screenshot Viewer 3.0.2" --notes "Быстрый захват экрана, редактор, PNG и автоматическая тема Windows. Версия до добавления QR."
