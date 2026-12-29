@@ -2,40 +2,50 @@
 
 **Быстрый и лёгкий скриншот для Windows · Fast, lightweight screenshots for Windows**
 
-[Скачать QR-версию / Download QR edition](https://github.com/nikitosikvo2011-max/Screenshot-Viewer/releases/download/v3.0.3-qr/ScreenshotViewer-QR-Setup.exe) · [Все релизы / All releases](https://github.com/nikitosikvo2011-max/Screenshot-Viewer/releases)
+[Скачать Screenshot Viewer 3.1.1 / Download Screenshot Viewer 3.1.1](https://github.com/nikitosikvo2011-max/Screenshot-Viewer/releases/download/v3.1.1/ScreenshotViewer-Setup-3.1.1.exe) · [Все релизы / All releases](https://github.com/nikitosikvo2011-max/Screenshot-Viewer/releases)
 
 ## Русский
 
-Захватывай область, монитор или готовый фрагмент экрана. Рисуй поверх снимка в редакторе. Снимки сохраняются в PNG и копируются в буфер обмена. Приложение работает в фоне и подстраивается под тему Windows.
+Screenshot Viewer захватывает область или монитор, распознаёт QR, извлекает текст, переводит английские фрагменты на русский и позволяет рисовать поверх снимка. OCR и перевод Bergamot выполняются локально, без отправки текста во внешние API. Приложение следует системной теме Windows.
 
-### QR-коды
-
-Выбери вкладку **QR** и выдели область. Распознавание выполняется локально в фоне. HTTP/HTTPS-ссылка открывается в браузере при включённой настройке автоматического открытия. Обычный текст копируется в буфер. Если кодов несколько, появится список для выбора. Настройка доступна в окне настроек.
+В версии 3.1.1 перевод стал примерно на 15% крупнее. Русские слова сохраняются, а в смешанных строках переводятся только английские фрагменты. Перевод размещается в исходной области текста и уменьшается лишь настолько, насколько требуется для аккуратного размещения. Подсказки всех шести режимов получили единый прозрачный текстовый стиль. Верхняя панель и белая активная плашка не менялись.
 
 ### Использование
 
-1. Скачай и запусти установщик QR-версии.
-2. Нажми **Win + Shift + S** для захвата.
-3. Открой настройки через **Ctrl + Alt + P**.
-4. **Esc** закрывает захват, **Shift + Esc** копирует рисунок из редактора.
+- **Win + Shift + S** — открыть захват.
+- **Ctrl + Alt + P** — открыть настройки.
+- Клавиши **1–6** — переключить режим в открытой панели.
+- **Esc** — отменить выделение или снять перевод.
+- **Shift + Esc** — скопировать снимок с рисунком из редактора.
+
+Для OCR нужны английский и русский языковые пакеты распознавания Windows.
 
 ## English
 
-Capture a screen region, monitor or predefined section. Draw over screenshots in the editor. Images are saved as PNG and copied to the clipboard. The app runs in the background and follows the Windows theme.
+Screenshot Viewer captures a screen region or monitor, recognizes QR codes, extracts text, translates English fragments into Russian, and lets you draw over screenshots. OCR and Bergamot translation run locally without sending text to external APIs. The app follows the Windows system theme.
 
-### QR codes
-
-Select the **QR** tab and drag a region. QR recognition runs locally in the background. HTTP/HTTPS links open in the default browser when automatic opening is enabled. Plain text is copied to the clipboard. Multiple codes appear in a selection list. The automatic opening option is available in Settings.
+In version 3.1.1, translated text is about 15% larger. Existing Russian words are preserved, and only English fragments in mixed lines are translated. The result stays in the source text area and scales down only as needed to fit cleanly. Hints in all six modes now share a transparent text-only style. The main panel and active white pill are unchanged.
 
 ### Getting started
 
-1. Download and run the QR edition installer.
-2. Press **Win + Shift + S** to capture.
-3. Press **Ctrl + Alt + P** for settings.
-4. Press **Esc** to close capture or **Shift + Esc** to copy a drawing from the editor.
+- **Win + Shift + S** — open capture.
+- **Ctrl + Alt + P** — open Settings.
+- Keys **1–6** — switch modes while the panel is open.
+- **Esc** — cancel a selection or dismiss a translation.
+- **Shift + Esc** — copy the editor image with its drawing.
 
-## Интерфейс / Interface
+Windows English and Russian OCR language packs are required.
 
-| Тёмная / Dark | Светлая / Light |
+## Скриншоты до и после / Before and after
+
+Слева показан ранее опубликованный кадр 3.0.3 QR. Это архивный снимок старой публичной версии. Справа — живая версия 3.1.1 с шестью подсказками.
+
+The left image is an archived panel screenshot from the earlier public 3.0.3 QR release. The right image is a live capture from 3.1.1 with the six mode hints.
+
+| До / Earlier public panel | После / Updated 3.1.1 hints |
 | --- | --- |
-| ![Dark panel](panel-dark.png) | ![Light panel](panel-light.png) |
+| ![Earlier public panel](panel-dark.png) | ![Six updated mode hints](screenshots/hints-6-modes.png) |
+
+### Перевод / Translation
+
+![English text translated in Screenshot Viewer 3.1.1](screenshots/translation.png)
